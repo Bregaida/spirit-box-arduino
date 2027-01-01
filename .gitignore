@@ -1,0 +1,8 @@
+# saídas de compilação da Arduino IDE / arduino-cli
+build/
+*.hex
+*.elf
+*.eep
+# sistema
+Thumbs.db
+.DS_Store
